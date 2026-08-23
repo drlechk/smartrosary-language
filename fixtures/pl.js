@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pl",
-    "version": "1.42",
+    "version": "1.43",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -107,7 +107,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l014",
-        "value": "Restart za",
+        "value": "Ponowne uruchomienie za",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -408,14 +408,14 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l057",
-        "value": "Aktualizacja firmware zakończona pomyślnie\nWersja %s  %s",
+        "value": "Aktualizacja oprogramowania zakończona pomyślnie\nWersja %s  %s",
         "storageType": "blob",
         "encoding": "utf-8"
       },
       {
         "namespace": "lang",
         "key": "l058",
-        "value": "Aktualizacja firmware nie powiodła się\nSpróbuj ponownie.",
+        "value": "Aktualizacja oprogramowania nie powiodła się\nSpróbuj ponownie.",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -436,7 +436,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l061",
-        "value": "Autodtwarzanie",
+        "value": "Automatyczne\nodtwarzanie",
         "storageType": "blob",
         "encoding": "utf-8"
       },

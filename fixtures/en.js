@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "en",
-    "version": "1.38",
+    "version": "1.41",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -422,14 +422,14 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l059",
-        "value": "Audio",
+        "value": "Voice",
         "storageType": "blob",
         "encoding": "utf-8"
       },
       {
         "namespace": "lang",
         "key": "l060",
-        "value": "Playback\nvolume",
+        "value": "Voice\nvolume",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -451,6 +451,20 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l063",
         "value": "Alternating prayer",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l064",
+        "value": "Bell feedback\n(chime)",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l065",
+        "value": "Enable",
         "storageType": "blob",
         "encoding": "utf-8"
       },

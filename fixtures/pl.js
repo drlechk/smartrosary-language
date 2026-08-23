@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pl",
-    "version": "1.38",
+    "version": "1.41",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -72,7 +72,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l009",
-        "value": "Haptyczna informacja\nzwrotna (wibracja)",
+        "value": "Haptyka\n(wibracja)",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -422,14 +422,14 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l059",
-        "value": "Audio",
+        "value": "Głos",
         "storageType": "blob",
         "encoding": "utf-8"
       },
       {
         "namespace": "lang",
         "key": "l060",
-        "value": "Głośność\nodtwarzania",
+        "value": "Głośność\ngłosu",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -451,6 +451,20 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l063",
         "value": "Modlitwa\nnaprzemienna",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l064",
+        "value": "Sygnał dzwonka\n(ton)",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l065",
+        "value": "Włącz",
         "storageType": "blob",
         "encoding": "utf-8"
       },

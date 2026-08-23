@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pt",
-    "version": "1.38",
+    "version": "1.41",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -422,14 +422,14 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l059",
-        "value": "Áudio",
+        "value": "Voz",
         "storageType": "blob",
         "encoding": "utf-8"
       },
       {
         "namespace": "lang",
         "key": "l060",
-        "value": "Volume de\nreprodução",
+        "value": "Volume\nda voz",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -451,6 +451,20 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l063",
         "value": "Oração\nalternada",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l064",
+        "value": "Som de sino\n(feedback)",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l065",
+        "value": "Ativar",
         "storageType": "blob",
         "encoding": "utf-8"
       },

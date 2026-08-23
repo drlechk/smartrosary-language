@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "la",
-    "version": "1.38",
+    "version": "1.41",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -422,14 +422,14 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l059",
-        "value": "Audio",
+        "value": "Vox",
         "storageType": "blob",
         "encoding": "utf-8"
       },
       {
         "namespace": "lang",
         "key": "l060",
-        "value": "Sonus\nvolumen",
+        "value": "Vocis\nvolumen",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -451,6 +451,20 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l063",
         "value": "Oratio\nalternata",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l064",
+        "value": "Tintinnabulum\n(signum)",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l065",
+        "value": "Activa",
         "storageType": "blob",
         "encoding": "utf-8"
       },

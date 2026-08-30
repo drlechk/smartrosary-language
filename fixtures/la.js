@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "la",
-    "version": "1.44",
+    "version": "1.45",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [

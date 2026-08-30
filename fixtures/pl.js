@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pl",
-    "version": "1.44",
+    "version": "1.45",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -485,7 +485,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "lang",
         "key": "l068",
-        "value": "Pokój",
+        "value": "Pokoju",
         "storageType": "blob",
         "encoding": "utf-8"
       },

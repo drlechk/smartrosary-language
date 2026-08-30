@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "it",
-    "version": "1.42",
+    "version": "1.44",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -469,9 +469,30 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l066",
+        "value": "P",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l067",
+        "value": "Media pace",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l068",
+        "value": "Pace",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nGaudiosi (lun. | sab.)\nLuminosi (gio.)\nDolorosi (mar. | ven.)\nGloriosi (mer. | dom.)\nCoroncina\nIntenzione",
+        "value": "-\nGaudiosi (lun. | sab.)\nLuminosi (gio.)\nDolorosi (mar. | ven.)\nGloriosi (mer. | dom.)\nCoroncina\nRosario della Pace\nIntenzione",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -507,6 +528,48 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "mT5",
         "value": "Coroncina",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "mT6",
+        "value": "Rosario della Pace",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m06",
+        "value": "Credo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m16",
+        "value": "Padre nostro",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m26",
+        "value": "Ave Maria",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m36",
+        "value": "Gloria al Padre",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m46",
+        "value": "Gruppo",
         "storageType": "blob",
         "encoding": "utf-8"
       },

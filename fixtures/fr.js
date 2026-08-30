@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "fr",
-    "version": "1.42",
+    "version": "1.44",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -469,9 +469,30 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l066",
+        "value": "P",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l067",
+        "value": "Moy. paix",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l068",
+        "value": "Paix",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nJoyeux (lun. | sam.)\nLumineux (jeu.)\nDouloureux (mar. | ven.)\nGlorieux (mer. | dim.)\nChapelet\nIntention",
+        "value": "-\nJoyeux (lun. | sam.)\nLumineux (jeu.)\nDouloureux (mar. | ven.)\nGlorieux (mer. | dim.)\nChapelet\nRosaire de la Paix\nIntention",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -507,6 +528,48 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "mT5",
         "value": "Chapelet",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "mT6",
+        "value": "Rosaire de la Paix",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m06",
+        "value": "Credo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m16",
+        "value": "Notre Père",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m26",
+        "value": "Je vous salue Marie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m36",
+        "value": "Gloire au Père",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m46",
+        "value": "Groupe",
         "storageType": "blob",
         "encoding": "utf-8"
       },

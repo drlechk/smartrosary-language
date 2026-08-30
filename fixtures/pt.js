@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pt",
-    "version": "1.42",
+    "version": "1.44",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -469,9 +469,30 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l066",
+        "value": "P",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l067",
+        "value": "Méd. paz",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l068",
+        "value": "Paz",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nGozosos (seg. | sáb.)\nLuminosos (qui.)\nDolorosos (ter. | sex.)\nGloriosos (qua. | dom.)\nTerço da Misericórdia\nIntenção",
+        "value": "-\nGozosos (seg. | sáb.)\nLuminosos (qui.)\nDolorosos (ter. | sex.)\nGloriosos (qua. | dom.)\nTerço da Misericórdia\nRosário da Paz\nIntenção",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -507,6 +528,48 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "mT5",
         "value": "Terço da Misericórdia",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "mT6",
+        "value": "Rosário da Paz",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m06",
+        "value": "Credo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m16",
+        "value": "Pai-Nosso",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m26",
+        "value": "Ave-Maria",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m36",
+        "value": "Glória ao Pai",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m46",
+        "value": "Grupo",
         "storageType": "blob",
         "encoding": "utf-8"
       },

@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.45",
+    "version": "1.46",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -570,6 +570,13 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m46",
         "value": "Gruppe",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m56",
+        "value": "für den Sieg Mariens\nfür die Niederlage Satans\nfür den Triumph des Unbefleckten Herzens Mariens\nKönigin des Friedens, bitte für uns.",
         "storageType": "blob",
         "encoding": "utf-8"
       },

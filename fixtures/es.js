@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "es",
-    "version": "1.45",
+    "version": "1.46",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -570,6 +570,13 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m46",
         "value": "Grupo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m56",
+        "value": "por la victoria de María\npor la derrota de Satanás\npor el triunfo del Inmaculado Corazón de María\nReina de la Paz, ruega por nosotros.",
         "storageType": "blob",
         "encoding": "utf-8"
       },

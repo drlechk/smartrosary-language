@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "en",
-    "version": "1.45",
+    "version": "1.46",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -570,6 +570,13 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m46",
         "value": "Group",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m56",
+        "value": "for the victory of Mary\nfor the defeat of Satan\nfor the triumph of the Immaculate Heart of Mary\nQueen of Peace, pray for us.",
         "storageType": "blob",
         "encoding": "utf-8"
       },

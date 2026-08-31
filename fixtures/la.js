@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "la",
-    "version": "1.45",
+    "version": "1.46",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -570,6 +570,13 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m46",
         "value": "Coetus",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "mysteries",
+        "key": "m56",
+        "value": "pro victoria Mariae\nad Satanam devincendum\npro triumpho Immaculati Cordis Mariae\nRegina pacis, ora pro nobis.",
         "storageType": "blob",
         "encoding": "utf-8"
       },

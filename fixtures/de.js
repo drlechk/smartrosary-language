@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nFreudenvolle (Mo. | Sa.)\nLichtreiche (Do.)\nSchmerzhafte (Di. | Fr.)\nGlorreiche (Mi. | So.)\nKorone\nRosenkranz des Friedens\nAnliegen",
+        "value": "-\nFreudenvolle (Mo. | Sa.)\nLichtreiche (Do.)\nSchmerzhafte (Di. | Fr.)\nGlorreiche (Mi. | So.)\nKorone\nFriedenskorone\nAnliegen",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosenkranz des Friedens",
+        "value": "Friedenskorone",
         "storageType": "blob",
         "encoding": "utf-8"
       },

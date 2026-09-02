@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "la",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\ngaudiosa (lun.|sab.)\nluminosa (iov.)\ndolorosa (mar.|ven.)\ngloriosa (mer.|dom.)\nCoronula\nRosarium Pacis\nIntentio",
+        "value": "-\ngaudiosa (lun.|sab.)\nluminosa (iov.)\ndolorosa (mar.|ven.)\ngloriosa (mer.|dom.)\nCoronula\nCoronula Pacis\nIntentio",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosarium Pacis",
+        "value": "Coronula Pacis",
         "storageType": "blob",
         "encoding": "utf-8"
       },

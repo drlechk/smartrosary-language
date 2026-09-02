@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "fr",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nJoyeux (lun. | sam.)\nLumineux (jeu.)\nDouloureux (mar. | ven.)\nGlorieux (mer. | dim.)\nChapelet\nRosaire de la Paix\nIntention",
+        "value": "-\nJoyeux (lun. | sam.)\nLumineux (jeu.)\nDouloureux (mar. | ven.)\nGlorieux (mer. | dim.)\nChapelet\nChapelet de la Paix\nIntention",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosaire de la Paix",
+        "value": "Chapelet de la Paix",
         "storageType": "blob",
         "encoding": "utf-8"
       },

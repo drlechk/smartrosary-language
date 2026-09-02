@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "it",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nGaudiosi (lun. | sab.)\nLuminosi (gio.)\nDolorosi (mar. | ven.)\nGloriosi (mer. | dom.)\nCoroncina\nRosario della Pace\nIntenzione",
+        "value": "-\nGaudiosi (lun. | sab.)\nLuminosi (gio.)\nDolorosi (mar. | ven.)\nGloriosi (mer. | dom.)\nCoroncina\nCoroncina della Pace\nIntenzione",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosario della Pace",
+        "value": "Coroncina della Pace",
         "storageType": "blob",
         "encoding": "utf-8"
       },

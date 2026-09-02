@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "es",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nGozosos (lun. | sáb.)\nLuminosos (jue.)\nDolorosos (mar. | vie.)\nGloriosos (mié. | dom.)\nCoronilla\nRosario de la Paz\nIntención",
+        "value": "-\nGozosos (lun. | sáb.)\nLuminosos (jue.)\nDolorosos (mar. | vie.)\nGloriosos (mié. | dom.)\nCoronilla\nCoronilla de la Paz\nIntención",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosario de la Paz",
+        "value": "Coronilla de la Paz",
         "storageType": "blob",
         "encoding": "utf-8"
       },

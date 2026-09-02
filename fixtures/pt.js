@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pt",
-    "version": "1.46",
+    "version": "1.47",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -492,7 +492,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nGozosos (seg. | sáb.)\nLuminosos (qui.)\nDolorosos (ter. | sex.)\nGloriosos (qua. | dom.)\nTerço da Misericórdia\nRosário da Paz\nIntenção",
+        "value": "-\nGozosos (seg. | sáb.)\nLuminosos (qui.)\nDolorosos (ter. | sex.)\nGloriosos (qua. | dom.)\nTerço da Misericórdia\nTerço da Paz\nIntenção",
         "storageType": "blob",
         "encoding": "utf-8"
       },
@@ -534,7 +534,7 @@ window.registerNvsEditorFixture({
       {
         "namespace": "mysteries",
         "key": "mT6",
-        "value": "Rosário da Paz",
+        "value": "Terço da Paz",
         "storageType": "blob",
         "encoding": "utf-8"
       },

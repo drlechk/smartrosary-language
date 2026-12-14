@@ -36,3 +36,7 @@ Set `SMARTROSARY_LANGUAGE_DIR` to use a different checkout.
 - `smartrosary-app` downloads the published installer packages.
 - `smartrosary-mockups` and `smartrosary-howto` keep preview fixture copies
   synced from this repository for standalone static pages.
+
+## License and credits
+
+Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).

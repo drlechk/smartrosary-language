@@ -8,6 +8,8 @@ tools. The language editor owns editing, import/export, NVS encoding, CRC
 validation, and BLE upload behavior; this repository owns the strings and
 metadata.
 
+☕ Enjoying Smart Rosary? [Buy me a coffee](https://buymeacoffee.com/drlechk) to support the project.
+
 ## Contents
 
 - `fixtures.js` registers the browser fixture loader used by the language

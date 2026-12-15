@@ -8,7 +8,7 @@ tools. The language editor owns editing, import/export, NVS encoding, CRC
 validation, and BLE upload behavior; this repository owns the strings and
 metadata.
 
-☕ Enjoying Smart Rosary? [Buy me a coffee](https://buymeacoffee.com/drlechk) to support the project.
+<a href="https://buymeacoffee.com/drlechk"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" width="180"></a>
 
 ## Contents
 

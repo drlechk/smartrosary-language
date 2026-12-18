@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pl",
-    "version": "1.47",
+    "version": "1.48",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -490,6 +490,83 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l069",
+        "value": "Skonfigurować kartę SD? Pliki zostaną zachowane.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l070",
+        "value": "Skonfiguruj",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l071",
+        "value": "Formatuj",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l072",
+        "value": "Później",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l073",
+        "value": "Wszystkie dane na tej karcie SD zostaną usunięte. Przytrzymaj, aby potwierdzić.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l074",
+        "value": "Usuń wszystko",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l075",
+        "value": "Anuluj",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l076",
+        "value": "Nie wyjmuj karty.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l077",
+        "value": "Karta SD gotowa.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l078",
+        "value": "Sprawdź kartę SD.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l079",
+        "value": "Karta SD bez FAT32. Aby ją przygotować, sformatuj ją.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
         "value": "-\nradosne (pon.|so.)\nświałta (czw.)\nbolesne (wt.|pt.)\nchwalebne (śr.|niedz.)\nKoronka\nKoronka Pokoju\nIntencja",
@@ -717,146 +794,6 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m54",
         "value": "V. Ukoronowanie Matki Bożej na Królową nieba i ziemi   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m11i",
-        "value": "Stworzyłeś nas, Boże, na obraz i podobieństwo swoje. Mamy to podobieństwo rozwijać w ciągu całego naszego życia.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m21i",
-        "value": "Ty, Panie, chcesz, abyśmy wzajemnie sobie pomagali, żyjąc ze sobą jak miłujący się członkowie jednej wielkiej rodziny.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m31i",
-        "value": "Mamy się cieszyć z narodzin każdego dziecka w każdej rodzinie, dając mu należne miejsce w naszym sercu.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m41i",
-        "value": "Wszystko, co mamy dobrego, od Ciebie, Boże, pochodzi. Z wdzięcznością więc przyjmujemy to i z tego korzystamy, ale chcemy też być gotowi oddać Ci to wszystko, jeśli tego zażądasz.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m51i",
-        "value": "Stworzyłeś nas, Panie, dla siebie i niespokojne jest serce nasze, dopóki nie spocznie w Tobie. Szukamy Ciebie całe życie, a bez Ciebie nic i nikt nam nie da prawdziwego szczęścia.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m12i",
-        "value": "Jezus przyjmuje chrzest w Jordanie, a Ojciec Niebieski ogłasza Go swoim umiłowanym Synem. Prośmy Boga, abyśmy zawsze żyli zgodnie z łaską chrztu świętego.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m22i",
-        "value": "Jezus na prośbę Maryi przemienia wodę w wino, objawiając swoją chwałę. Prośmy, abyśmy zaufali Jezusowi i czynili wszystko, co nam powie.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m32i",
-        "value": "Jezus głosi Królestwo Boże i wzywa do nawrócenia. Prośmy o serca otwarte na Jego Słowo i gotowe do przemiany życia.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m42i",
-        "value": "Jezus objawia swoją chwałę na górze Tabor, umacniając wiarę uczniów. Prośmy o światło wiary, abyśmy dostrzegali obecność Boga w naszym życiu.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m52i",
-        "value": "Jezus podczas Ostatniej Wieczerzy daje nam swoje Ciało i Krew jako pokarm na życie wieczne. Dziękujmy za dar Eucharystii i prośmy o godne jej przyjmowanie.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m13i",
-        "value": "Gdy ciemna noc zapanuje w duszy, gdy lęk przed zbliżającą się przyszłością wyciska nam zimny pot, wtedy szukamy pomocy i pociechy u Boga za pośrednictwem Anioła Pocieszenia.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m23i",
-        "value": "I obecnie często biczujemy Chrystusa w Jego Mistycznym Ciele: myślą, słowem, a nieraz i konkretnymi czynami niesprawiedliwości społecznej. A Jezus czeka na nasze opamiętanie się.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m33i",
-        "value": "Ludzie szydzili z królewskiej godności Chrystusa Pana, lecz jakże inaczej Bóg Ojciec patrzył na swego umęczonego Syna. Nauczmy się patrzeć z punktu widzenia Bożego na naszych braci w Chrystusie, zwłaszcza sponiewieranych.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m43i",
-        "value": "Dźwiganie krzyża na Kalwarię odsłania przed nami niezliczone możliwości udzielania czynnej pomocy cierpiącym członkom Mistycznego Ciała Chrystusa. Trzeba tylko chcieć zobaczyć i skorzystać ze Światła, dopóki jeszcze jest dzień.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m53i",
-        "value": "Trzeba przybliżyć się i stanąć tuż pod krzyżem, by zbawcze spojrzenie Jezusa, pełne miłości i przebaczenia, przemówiło do głębi naszego serca: „Ty przynajmniej kochaj Mnie i moich braci, podobnie jak Ja kochałem cierpiących”.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m14i",
-        "value": "Chrystus zmartwychwstał, ale i nam daje duchowy udział w swoim Zmartwychwstaniu przez uczestnictwo w Ofierze Mszy Świętej. Jezus chce, byśmy jak najobficiej czerpali z tego źródła zarówno dla siebie, jak i dla całego Kościoła.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m24i",
-        "value": "Niebo, dom Ojca, jest celem naszej pielgrzymki na ziemi. Jeżeli miłujemy Jezusa, naszego Zbawiciela, z całego serca, to i myślą naszą będziemy wybiegać z wielką tęsknotą za Nim do nieba.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m34i",
-        "value": "Trzeba nastawić się na słowa Ducha Świętego, by usłyszeć Jego wymagania i chętnie wprowadzić je w życie. Życie w Duchu Świętym to źródło najczystszej radości.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m44i",
-        "value": "Łaska Boża, wykorzystana przez Maryję w całej pełni, doszła w Jej duszy do najwyższego rozkwitu, dlatego też po śmierci z duszą i ciałem została wzięta do nieba. Maryjo, pociągnij i nas za sobą i okaż się nam Matką Miłosierdzia.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m54i",
-        "value": "Ciebie, Boże, chwalimy za ukoronowanie w niebie Maryi. Uczyń nas pokornymi sługami Królowej nieba i ziemi, byśmy w Twym planie zbawienia mogli wszystkim dopomóc.   -",
         "storageType": "blob",
         "encoding": "utf-8"
       }

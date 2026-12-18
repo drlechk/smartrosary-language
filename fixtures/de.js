@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.47",
+    "version": "1.48",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -490,6 +490,83 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l069",
+        "value": "SD-Karte einrichten? Vorhandene Dateien bleiben erhalten.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l070",
+        "value": "Einrichten",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l071",
+        "value": "Formatieren",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l072",
+        "value": "Später",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l073",
+        "value": "Alle Daten auf dieser SD-Karte werden gelöscht. Zum Bestätigen gedrückt halten.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l074",
+        "value": "Alles löschen",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l075",
+        "value": "Abbrechen",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l076",
+        "value": "Karte nicht entfernen.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l077",
+        "value": "SD-Karte bereit.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l078",
+        "value": "SD-Karte nicht bereit. Bitte prüfen.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l079",
+        "value": "SD-Karte ohne FAT32. Zum Einrichten ist eine Formatierung nötig.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
         "value": "-\nFreudenvolle (Mo. | Sa.)\nLichtreiche (Do.)\nSchmerzhafte (Di. | Fr.)\nGlorreiche (Mi. | So.)\nKorone\nFriedenskorone\nAnliegen",
@@ -717,146 +794,6 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m54",
         "value": "V. Die Krönung der seligen Jungfrau Maria zur Königin des Himmels und der Erde   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m11i",
-        "value": "Du hast uns, o Gott, nach Deinem Bild und Gleichnis geschaffen. Wir müssen dieses Gleichnis unser ganzes Leben lang pflegen.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m21i",
-        "value": "Du, Herr, möchtest, dass wir einander helfen und als liebende Mitglieder einer einen großen Familie leben.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m31i",
-        "value": "Wir sollen uns über die Geburt jedes Kindes in jeder Familie freuen und ihm seinen rechtmäßigen Platz in der Familie geben.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m41i",
-        "value": "Alles Gute, das wir haben, kommt von Dir, o Gott. Mit Dankbarkeit nehmen wir diese Gaben an und wollen sie teilen.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m51i",
-        "value": "Du hast uns, Herr, für Dich geschaffen, und unser Herz findet keine Ruhe, bis es in Dir ruht.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m12i",
-        "value": "Jesus empfängt die Taufe im Jordan, und der Himmlische Vater verkündet Ihn als seinen geliebten Sohn... Mögen wir stets im Einklang mit der Gnade der heiligen Taufe leben.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m22i",
-        "value": "Auf Bitten Marias wandelt Jesus Wasser in Wein... damit wir Jesus vertrauen und alles tun, was Er uns sagt.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m32i",
-        "value": "Jesus verkündet das Reich Gottes und ruft zur Umkehr auf. Beten wir für Herzen, die offen sind für Sein Wort.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m42i",
-        "value": "Jesus offenbart Seine Herrlichkeit auf dem Berg Tabor und stärkt den Glauben Seiner Jünger... Lasst uns dafür beten.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m52i",
-        "value": "Beim letzten Abendmahl gibt uns Jesus Seinen Leib und Sein Blut als Speise für das ewige Leben.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m13i",
-        "value": "Wenn eine dunkle Nacht über die Seele kommt und die Furcht vor der nahenden Zukunft uns überwältigt... so suchen wir Trost und Beistand bei Gott durch den Engel der Tröstung.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m23i",
-        "value": "Auch heute noch geißeln wir Christus in Seinem mystischen Leib durch gesellschaftliche Gleichgültigkeit. Und Jesus wartet...   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m33i",
-        "value": "Man verspottete die königliche Würde Christi... Lasst uns daran denken, unseren Brüdern und Schwestern in Not zu dienen.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m43i",
-        "value": "Den Kreuzweg bis nach Golgatha zu tragen, zeigt unzählige Möglichkeiten, an Christi Passion teilzuhaben... Lasst uns beten.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m53i",
-        "value": "Wir müssen uns unter das Kreuz stellen, um den liebevollen Blick Jesu zu empfangen...   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m14i",
-        "value": "Christus ist auferstanden, und Er lädt auch uns ein, an Seinem geistlichen Sieg teilzuhaben... Bitten wir um diese Gabe.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m24i",
-        "value": "Der Himmel, die Heimat des Vaters, ist das Ziel unserer Wallfahrt auf Erden. Wenn wir Jesus lieben, wird unser Herz heimkehren.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m34i",
-        "value": "Wir müssen unsere geistliche Sensibilität selbst für das leiseste Flüstern Gottes schärfen... für das Leben im Heiligen Geist.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m44i",
-        "value": "Die Gnade Gottes erreichte in Maria ihre Vollendung... Bitten wir sie, allen Menschen den Weg zu Christus zu zeigen.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m54i",
-        "value": "Wir preisen Dich, o Gott, für die Krönung Deiner geliebten Mutter im Himmel...   -",
         "storageType": "blob",
         "encoding": "utf-8"
       }

@@ -43,11 +43,14 @@ Set `SMARTROSARY_LANGUAGE_DIR` to use a different checkout.
 
 Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).
 
-## Optional microSD prompts
+## Language v1.48 and optional SD reflections
 
-`sd-media.json` contains the on-device setup, confirmation and result messages
-for all eight languages. Keep the keys identical across locales. The rectangular
-SD firmware reads this extension during its build and uses the installed NVS
-language ID at runtime. Changes require updating the firmware submodule and
-rebuilding. The standard 20 KiB NVS fixtures are unchanged. Never remove the
-explicit warning about losing all card data or the instruction to press and hold.
+The NVS fixtures retain all menu and static prayer text, including the complete
+mystery titles. Keys `l069` through `l079` contain the optional SD setup dialog
+in order (setup, initialize, format, later, warning, erase, cancel, busy,
+success, error, unformatted). Keep the erase warning explicit in every language.
+
+Only the 20 optional second lines per language moved to [reflections.json](reflections.json).
+Keep the original keys `m11i` through `m54i` (part, group, suffix). The dashboard
+packages these separately for the card. They are never required for prayer.
+Firmware without SD support can continue using v1.47 for the old second lines.

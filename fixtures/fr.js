@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "fr",
-    "version": "1.47",
+    "version": "1.48",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -490,6 +490,83 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l069",
+        "value": "Configurer la carte SD ? Les fichiers seront conservés.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l070",
+        "value": "Configurer",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l071",
+        "value": "Formater",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l072",
+        "value": "Plus tard",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l073",
+        "value": "Toutes les données de cette carte SD seront effacées. Maintenez le bouton pour confirmer.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l074",
+        "value": "Tout effacer",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l075",
+        "value": "Annuler",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l076",
+        "value": "Ne retirez pas la carte.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l077",
+        "value": "Carte SD prête.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l078",
+        "value": "Vérifiez la carte SD.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l079",
+        "value": "Carte SD sans FAT32. Formatez-la pour la configurer.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
         "value": "-\nJoyeux (lun. | sam.)\nLumineux (jeu.)\nDouloureux (mar. | ven.)\nGlorieux (mer. | dim.)\nChapelet\nChapelet de la Paix\nIntention",
@@ -717,146 +794,6 @@ window.registerNvsEditorFixture({
         "namespace": "mysteries",
         "key": "m54",
         "value": "V. Le Couronnement de la Bienheureuse Vierge Marie comme Reine du Ciel et de la Terre   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m11i",
-        "value": "Tu nous as créés, ô Dieu, à Ton image et à Ta ressemblance. Nous devons cultiver cette ressemblance tout au long de notre vie.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m21i",
-        "value": "Toi, Seigneur, tu désires que nous nous aidions les uns les autres, vivant ensemble comme les membres aimants d'une grande famille.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m31i",
-        "value": "Nous devrions nous réjouir de la naissance de chaque enfant dans chaque famille, en leur donnant la place qui leur revient dans nos cœurs.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m41i",
-        "value": "Tout le bien que nous avons vient de Toi, ô Dieu. Avec gratitude, nous accueillons ces dons et voulons être prêts à les rendre tous si Tu l'exiges.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m51i",
-        "value": "Tu nous as créés, Seigneur, pour Toi, et notre cœur est sans repos tant qu'il ne repose pas en Toi. Rappelle-nous Ton amour, car sans Toi rien ni personne ne peut nous donner le vrai bonheur.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m12i",
-        "value": "Jésus reçoit le baptême dans le Jourdain, et le Père céleste le proclame comme son Fils bien-aimé... Demandons à Dieu de toujours vivre selon la grâce du saint baptême.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m22i",
-        "value": "À la demande de Marie, Jésus transforme l'eau en vin... afin que nous mettions notre confiance en Jésus et fassions tout ce qu'Il nous dira.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m32i",
-        "value": "Jésus proclame le Royaume de Dieu et appelle à la conversion. Prions pour des cœurs ouverts à Sa Parole et prêts à une transformation de vie.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m42i",
-        "value": "Jésus révèle Sa gloire sur le mont Thabor, affermissant la foi de Ses disciples... Prions pour la lumière de la foi afin de reconnaître la présence de Dieu dans nos vies.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m52i",
-        "value": "Pendant la Dernière Cène, Jésus nous donne Son Corps et Son Sang comme nourriture pour la vie éternelle. Rendons grâce pour le don de l'Eucharistie et demandons la grâce de la recevoir dignement.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m13i",
-        "value": "Lorsqu'une nuit obscure tombe sur l'âme, lorsque la peur de l'avenir qui approche nous accable... Cherchons aide et consolation auprès de Dieu par l'Ange de la Consolation.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m23i",
-        "value": "Aujourd'hui encore, nous flagellons souvent le Christ dans Son Corps mystique par l'indifférence sociale. Et Jésus attend notre repentir.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m33i",
-        "value": "Les hommes se sont moqués de la dignité royale du Christ Seigneur... Souvenons-nous de prendre soin de nos frères et sœurs dans le Christ, surtout de ceux qui sont maltraités.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m43i",
-        "value": "Porter la croix vers le Calvaire révèle d'innombrables façons de participer à la Passion du Christ... Demandons la Lumière pour le voir et en profiter tant qu'il fait encore jour.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m53i",
-        "value": "Nous devons nous approcher et nous tenir tout près de la croix afin que le regard sauveur de Jésus, plein d'amour, embrasse nos frères et sœurs comme Il a aimé ceux qui souffrent.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m14i",
-        "value": "Le Christ est ressuscité, et Il nous donne aussi part à Sa victoire spirituelle... Demandons ce don afin de puiser à cette source pour nous-mêmes et pour toute l'Église.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m24i",
-        "value": "Le Ciel, la maison du Père, est le but de notre pèlerinage sur la terre. Si nous aimons Jésus, nos cœurs s'élanceront vers Lui avec un grand désir du Ciel.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m34i",
-        "value": "Nous devons affiner notre sensibilité spirituelle jusqu'au plus léger murmure de Dieu... Car la vie dans le Saint-Esprit est la source de la joie la plus pure.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m44i",
-        "value": "La grâce de Dieu, pleinement réalisée en Marie, a atteint sa plénitude dans son âme... Demandons-lui de nous attirer à sa suite et de se montrer à nous comme Mère de Miséricorde.   -",
-        "storageType": "blob",
-        "encoding": "utf-8"
-      },
-      {
-        "namespace": "mysteries",
-        "key": "m54i",
-        "value": "Nous Te louons, ô Dieu, d'avoir couronné au Ciel Ta Mère bien-aimée... Demandons-lui d'aider tous les peuples, dans le plan de salut de Dieu, à parvenir au salut.   -",
         "storageType": "blob",
         "encoding": "utf-8"
       }

@@ -42,3 +42,12 @@ Set `SMARTROSARY_LANGUAGE_DIR` to use a different checkout.
 ## License and credits
 
 Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).
+
+## Optional microSD prompts
+
+`sd-media.json` contains the on-device setup, confirmation and result messages
+for all eight languages. Keep the keys identical across locales. The rectangular
+SD firmware reads this extension during its build and uses the installed NVS
+language ID at runtime. Changes require updating the firmware submodule and
+rebuilding. The standard 20 KiB NVS fixtures are unchanged. Never remove the
+explicit warning about losing all card data or the instruction to press and hold.

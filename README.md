@@ -43,7 +43,7 @@ Set `SMARTROSARY_LANGUAGE_DIR` to use a different checkout.
 
 Credit **SmartRosary and its contributors**. Noncommercial forks and changes are permitted with attribution. See [LICENSE](LICENSE) and [third-party credits and dependencies](README-LICENSES.md).
 
-## Language v1.48 and microSD setup
+## Language v1.49 and microSD setup
 
 The NVS fixtures retain all menu and static prayer text, including the complete
 mystery titles. Keys `l069` through `l079` contain the optional SD setup dialog
@@ -52,3 +52,5 @@ success, error, unformatted). Keep the erase warning explicit in every language.
 
 The optional second lines (keys `m11i` through `m54i`) are omitted.
 The 20 mystery titles and all static prayer text remain in the fixtures.
+
+The card settings page uses l080–l087 for the title, used, free, total, card information, erase, configure and the non-destructive rescan prompt. Keep the physical erase confirmation separate from this prompt.

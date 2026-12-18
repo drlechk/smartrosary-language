@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.48",
+    "version": "1.49",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -563,6 +563,62 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l079",
         "value": "SD-Karte ohne FAT32. Zum Einrichten ist eine Formatierung nötig.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l080",
+        "value": "SD-Karte",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l081",
+        "value": "Belegt",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l082",
+        "value": "Frei",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l083",
+        "value": "Gesamt",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l084",
+        "value": "Karteninfo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l085",
+        "value": "Löschen",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l086",
+        "value": "Konfigurieren",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l087",
+        "value": "Medien neu einlesen? Alle Dateien bleiben erhalten.",
         "storageType": "blob",
         "encoding": "utf-8"
       },

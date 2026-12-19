@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.49",
+    "version": "1.50",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -619,6 +619,27 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l087",
         "value": "Medien neu einlesen? Alle Dateien bleiben erhalten.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l088",
+        "value": "Beim Abziehen von\nUSB ausschalten",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l089",
+        "value": "Offenes WLAN",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l090",
+        "value": "WLAN-Fehler",
         "storageType": "blob",
         "encoding": "utf-8"
       },

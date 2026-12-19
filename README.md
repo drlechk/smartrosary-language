@@ -54,3 +54,15 @@ The optional second lines (keys `m11i` through `m54i`) are omitted.
 The 20 mystery titles and all static prayer text remain in the fixtures.
 
 The card settings page uses l080–l087 for the title, used, free, total, card information, erase, configure and the non-destructive rescan prompt. Keep the physical erase confirmation separate from this prompt.
+
+## Device menu definitions in 1.50
+
+All eight fixtures include the following additional language blobs.
+
+| Key | Menu | Constraints |
+| --- | --- | --- |
+| `l088` | Switch off on USB removal | At most two lines |
+| `l089` | Open Wi-Fi hotspot | One line |
+| `l090` | Wi-Fi failure | One line |
+
+Use UTF-8 and keep each value below 96 bytes. The SD-Karte firmware reads the installed values first. Keep `usb-power.json` and the title and error in `hotspot.json` aligned for older build tools. Use the editor generator above to validate all eight 20 KiB NVS partitions. Update the firmware and installer language pins together when publishing the new version. Release builds with earlier language partitions still have compiled fallback labels.

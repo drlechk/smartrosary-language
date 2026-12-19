@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "it",
-    "version": "1.49",
+    "version": "1.50",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -619,6 +619,27 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l087",
         "value": "Rileggere i contenuti? Tutti i file saranno conservati.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l088",
+        "value": "Spegni quando\nscolleghi il cavo USB",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l089",
+        "value": "Wi-Fi aperto",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l090",
+        "value": "Errore Wi-Fi",
         "storageType": "blob",
         "encoding": "utf-8"
       },

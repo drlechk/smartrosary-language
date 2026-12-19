@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "en",
-    "version": "1.49",
+    "version": "1.50",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -619,6 +619,27 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l087",
         "value": "Scan media again? All files will be kept.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l088",
+        "value": "Power off when\nUSB is unplugged",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l089",
+        "value": "Open Wi-Fi",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l090",
+        "value": "Wi-Fi error",
         "storageType": "blob",
         "encoding": "utf-8"
       },

@@ -1,0 +1,10 @@
+{
+  "de": ["Offenes WLAN", "Einschalten", "Ausschalten", "WLAN-Fehler"],
+  "en": ["Open Wi-Fi", "Turn on", "Turn off", "Wi-Fi error"],
+  "es": ["Wi-Fi abierta", "Activar", "Desactivar", "Error de Wi-Fi"],
+  "fr": ["Wi-Fi ouvert", "Activer", "Désactiver", "Erreur Wi-Fi"],
+  "it": ["Wi-Fi aperto", "Attiva", "Disattiva", "Errore Wi-Fi"],
+  "la": ["Wi-Fi apertum", "Accende", "Exstingue", "Error Wi-Fi"],
+  "pl": ["Otwarta sieć Wi-Fi", "Włącz", "Wyłącz", "Błąd Wi-Fi"],
+  "pt": ["Wi-Fi aberto", "Ativar", "Desativar", "Erro de Wi-Fi"]
+}

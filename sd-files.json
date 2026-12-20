@@ -1,0 +1,66 @@
+{
+  "en": [
+    "Files",
+    "Wallpapers",
+    "Voices",
+    "Sound themes",
+    "Other",
+    "Archived"
+  ],
+  "de": [
+    "Dateien",
+    "Bilder",
+    "Sprachpakete",
+    "Klangthemen",
+    "Sonstige",
+    "Im Archiv"
+  ],
+  "pl": [
+    "Pliki",
+    "Tapety",
+    "Głosy",
+    "Motywy dźwiękowe",
+    "Inne",
+    "W archiwum"
+  ],
+  "fr": [
+    "Fichiers",
+    "Fonds",
+    "Voix",
+    "Thèmes sonores",
+    "Autres",
+    "Archivés"
+  ],
+  "es": [
+    "Archivos",
+    "Fondos",
+    "Voces",
+    "Temas de sonido",
+    "Otros",
+    "Archivados"
+  ],
+  "pt": [
+    "Ficheiros",
+    "Fundos",
+    "Vozes",
+    "Temas sonoros",
+    "Outros",
+    "Arquivados"
+  ],
+  "it": [
+    "File",
+    "Sfondi",
+    "Voci",
+    "Temi sonori",
+    "Altri",
+    "Archiviati"
+  ],
+  "la": [
+    "Tabulae",
+    "Imagines",
+    "Voces",
+    "Soni",
+    "Aliae",
+    "In archivo"
+  ]
+}

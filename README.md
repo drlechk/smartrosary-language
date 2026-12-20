@@ -104,3 +104,10 @@ The firmware build reads these as two groups of six. They stay outside the 20 Ki
 
 Keep one nonempty label per line and each group under 192 UTF-8 bytes.
 The intention list uses the short mystery names from `l092` through `l095`.
+
+### SD information (firmware 2.02)
+
+`sd-files.json` supplies the firmware build with labels in the order total files,
+wallpapers, voice packages, sound themes, other files and archived files.
+Keep all eight locales and the same order. Archived files are a subset of the
+total. This companion resource does not change the NVS language partition.

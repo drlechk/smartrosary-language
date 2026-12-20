@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "en",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -640,6 +640,139 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l090",
         "value": "Wi-Fi error",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Connected to the app",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Joyful\nMon / Sat\nAnnunciation\nVisitation\nNativity\nPresentation\nFinding in the Temple",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Luminous\nThu\nBaptism\nWedding at Cana\nKingdom of God\nTransfiguration\nEucharist",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Sorrowful\nTue / Fri\nAgony in the Garden\nScourging\nCrowning with Thorns\nCarrying the Cross\nCrucifixion",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Glorious\nWed / Sun\nResurrection\nAscension\nPentecost\nAssumption\nCoronation of Mary",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Chaplet of Divine Mercy",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Peace Chaplet",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "No mystery",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "From the start",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Pray",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "More prayers",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Menu\nHistory\nSettings\nWi-Fi\nSD card\nSound\nVibration\nDevice info",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Display\nSound & voice\nStart & power\nDate & time\nDevice info",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Prayer history\nAverages\nTotal times\nMysteries\nDecades I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Screen\nWallpaper\nOrientation\nTones\nVoice\nPlayback\nStartup\nPower off\nUnplug USB\nOn\nOff\nNever\nIntentions\nAuto\nPray\nBack\nResume\nPreset\nNew\nOff\nOn",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Calibrate touch\nStart\nReset\nCancel\nSave\nRetry\nCheck",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Tap the centre of each target in turn.\nSave calibration?\nReset calibration?\nInaccurate taps.\nCould not save.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnostics",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Sound theme\nPreview\nMuted\nAudio busy\nReopen",
         "storageType": "blob",
         "encoding": "utf-8"
       },

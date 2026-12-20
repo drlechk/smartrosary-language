@@ -55,7 +55,7 @@ The 20 mystery titles and all static prayer text remain in the fixtures.
 
 The card settings page uses l080–l087 for the title, used, free, total, card information, erase, configure and the non-destructive rescan prompt. Keep the physical erase confirmation separate from this prompt.
 
-## Device menu definitions in 1.50
+## Device menu definitions in 1.50 and 1.51
 
 All eight fixtures include the following additional language blobs.
 
@@ -64,5 +64,43 @@ All eight fixtures include the following additional language blobs.
 | `l088` | Switch off on USB removal | At most two lines |
 | `l089` | Open Wi-Fi hotspot | One line |
 | `l090` | Wi-Fi failure | One line |
+| `l091` | Connected to the Companion app (1.51) | One short line, at most 30 characters |
 
 Use UTF-8 and keep each value below 96 bytes. The SD-Karte firmware reads the installed values first. Keep `usb-power.json` and the title and error in `hotspot.json` aligned for older build tools. Use the editor generator above to validate all eight 20 KiB NVS partitions. Update the firmware and installer language pins together when publishing the new version. Release builds with earlier language partitions still have compiled fallback labels.
+
+## Prayer picker (1.52)
+
+The round and rectangular builds use the following UTF-8 blobs in `lang`.
+The original `mS` order, full mystery titles and five-part texts remain available to all clients.
+
+| Keys | Content |
+| --- | --- |
+| `l092` through `l095` | Joyful, Luminous, Sorrowful, Glorious. Seven lines per key, with the short group name, weekdays and five short titles in prayer order. |
+| `l096`, `l097`, `l098` | Divine Mercy, Peace and no mystery |
+| `l099`, `l100` | From the start and Pray |
+| `l101` | Further prayers, second page on round displays |
+
+Use a single line for each of the last six keys. The intention label and scheduler suffix still follow the existing intention options. Firmware generates matching fallback strings for older partitions. Verify both rectangular orientations and the 240 and 466 pixel round displays before changing a label.
+
+## Device navigation (1.54)
+
+The five builds share seven line-based labels. Keep the line order unchanged.
+The menu reads each group from the installed language. Missing or malformed
+groups use the matching translation compiled from these fixtures.
+
+| Key | Lines in display order |
+|---|---|
+| `l102` | Menu, history, settings, Wi-Fi, SD, sound, vibration, device info |
+| `l103` | Display, sound and voice, power, date and time, info |
+| `l104` | History, averages, total times, mysteries, decades |
+| `l105` | Screen, wallpaper, rotation, tones, voice, playback, startup, shutdown, unplug USB, on, off, never, intentions, auto, pray, back, resume, preset, new, powered off, powered on |
+| `l106` | Calibrate touch, start, reset, cancel, save, retry, check |
+| `l107` | Tap the targets, confirm save, confirm reset, inaccurate taps, save error |
+| `l108` | Diagnostics (settings entry and page title) |
+| `l109` | Sound theme, preview, muted, busy, reopen |
+
+`sound-themes.json` contains the twelve localized theme names in audio manifest order.
+The firmware build reads these as two groups of six. They stay outside the 20 KiB NVS image.
+
+Keep one nonempty label per line and each group under 192 UTF-8 bytes.
+The intention list uses the short mystery names from `l092` through `l095`.

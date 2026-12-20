@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "fr",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -640,6 +640,139 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l090",
         "value": "Erreur Wi-Fi",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Connecté à l’application",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Joyeux\nLun / Sam\nAnnonciation\nVisitation\nNativité\nPrésentation\nJésus au Temple",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Lumineux\nJeu\nBaptême\nNoces de Cana\nRoyaume de Dieu\nTransfiguration\nEucharistie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Douloureux\nMar / Ven\nAgonie au jardin\nFlagellation\nCouronne d’épines\nPortement de croix\nCrucifixion",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Glorieux\nMer / Dim\nRésurrection\nAscension\nPentecôte\nAssomption\nCouronnement de Marie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Chapelet de la Miséricorde divine",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Chapelet de la paix",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "Sans mystère",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "Depuis le début",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Prier",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "Autres prières",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Menu\nHistorique\nRéglages\nWi-Fi\nCarte SD\nSon\nVibration\nAppareil",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Affichage\nSon et voix\nAlimentation\nDate et heure\nAppareil",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Prières\nMoyennes\nDurées totales\nMystères\nDizaines I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Écran\nFond\nOrientation\nSons\nVoix\nLecture\nDémarrage\nExtinction\nRetrait USB\nOui\nNon\nJamais\nIntentions\nAuto\nPrier\nRetour\nReprendre\nChoix\nDébut\nÉteint\nAllumé",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Calibrage tactile\nDémarrer\nRéinitialiser\nAnnuler\nEnregistrer\nRéessayer\nTest",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Touchez le centre de chaque point à tour de rôle.\nEnregistrer ce réglage ?\nEffacer le calibrage ?\nMesure imprécise.\nÉchec de la sauvegarde.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnostic",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Thème sonore\nÉcouter\nSon coupé\nSon occupé\nRouvrir",
         "storageType": "blob",
         "encoding": "utf-8"
       },

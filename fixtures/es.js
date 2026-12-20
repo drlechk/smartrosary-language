@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "es",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -640,6 +640,139 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l090",
         "value": "Error de Wi-Fi",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Conectado a la aplicación",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Gozosos\nLun / Sáb\nAnunciación\nVisitación\nNacimiento\nPresentación\nJesús en el templo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Luminosos\nJue\nBautismo\nBodas de Caná\nReino de Dios\nTransfiguración\nEucaristía",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Dolorosos\nMar / Vie\nOración en el huerto\nFlagelación\nCorona de espinas\nCamino del Calvario\nCrucifixión",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Gloriosos\nMié / Dom\nResurrección\nAscensión\nPentecostés\nAsunción\nCoronación de María",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Coronilla de la Divina Misericordia",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Coronilla de la Paz",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "Sin misterio",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "Desde el inicio",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Rezar",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "Más oraciones",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Menú\nHistorial\nAjustes\nWi-Fi\nTarjeta SD\nSonido\nVibración\nInformación",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Pantalla\nSonido y voz\nInicio y energía\nFecha y hora\nInformación",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Oraciones\nPromedios\nTiempos totales\nMisterios\nDecenas I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Pantalla\nFondo\nOrientación\nTonos\nVoz\nReproducción\nAl iniciar\nApagado\nQuitar USB\nSí\nNo\nNunca\nIntenciones\nAuto\nRezar\nVolver\nSeguir\nAjuste\nInicio\nApagar\nSeguir",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Calibrar pantalla\nIniciar\nRestablecer\nCancelar\nGuardar\nRepetir\nPrueba",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Toca el centro de cada punto por orden.\n¿Guardar calibración?\n¿Borrar calibración?\nMedición imprecisa.\nError al guardar.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnóstico",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Tema sonoro\nEscuchar\nSilenciado\nAudio ocupado\nReabrir",
         "storageType": "blob",
         "encoding": "utf-8"
       },

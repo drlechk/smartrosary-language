@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "de",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -640,6 +640,139 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l090",
         "value": "WLAN-Fehler",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Mit der App verbunden",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Freudenvolle\nMo / Sa\nVerkündigung\nHeimsuchung\nGeburt Jesu\nDarstellung im Tempel\nJesus im Tempel",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Lichtreiche\nDo\nTaufe Jesu\nHochzeit zu Kana\nReich Gottes\nVerklärung\nEucharistie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Schmerzhafte\nDi / Fr\nÖlberg\nGeißelung\nDornenkrönung\nKreuzweg\nKreuzestod",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Glorreiche\nMi / So\nAuferstehung\nHimmelfahrt\nPfingsten\nAufnahme Marias\nKrönung Marias",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Krone der Barmherzigkeit",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Friedenskrone",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "Ohne Geheimnis",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "Von Anfang an",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Beten",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "Weitere Gebete",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Menü\nVerlauf\nEinstellungen\nWLAN\nSD-Karte\nTon\nVibration\nGeräteinfo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Anzeige\nTon & Vorlesen\nStart & Energie\nDatum & Uhrzeit\nGeräteinfo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Gebetsverlauf\nDurchschnitt\nGesamtzeiten\nGeheimnisse\nGesätze I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Display\nHintergrund\nAusrichtung\nHinweistöne\nVorlesen\nWiedergabe\nBeim Start\nAusschalten\nUSB abziehen\nAn\nAus\nNie\nAnliegen\nAuto\nBeten\nZurück\nFortsetzen\nVorgabe\nNeu\nAus\nAn",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Touch kalibrieren\nStart\nZurücksetzen\nAbbrechen\nSpeichern\nWiederholen\nPrüfen",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Tippe nacheinander auf die Mitte der Punkte.\nKalibrierung speichern?\nKalibrierung löschen?\nMessung ungenau.\nSpeichern fehlgeschlagen.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnose",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Klangthema\nVorhören\nTon aus\nTon belegt\nNeu öffnen",
         "storageType": "blob",
         "encoding": "utf-8"
       },

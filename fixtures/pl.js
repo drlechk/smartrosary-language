@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "pl",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -644,9 +644,142 @@ window.registerNvsEditorFixture({
         "encoding": "utf-8"
       },
       {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Połączono z aplikacją",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Radosne\nPon / Sob\nZwiastowanie\nNawiedzenie\nNarodzenie Jezusa\nOfiarowanie\nOdnalezienie Jezusa",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Światła\nCzw\nChrzest Jezusa\nWesele w Kanie\nKrólestwo Boże\nPrzemienienie\nEucharystia",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Bolesne\nWt / Pt\nModlitwa w Ogrójcu\nBiczowanie\nCierniem ukoronowanie\nDroga krzyżowa\nUkrzyżowanie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Chwalebne\nŚr / Niedz\nZmartwychwstanie\nWniebowstąpienie\nZesłanie Ducha Św.\nWniebowzięcie\nUkoronowanie Maryi",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Koronka do Miłosierdzia Bożego",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Koronka Pokoju",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "Bez tajemnicy",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "Od początku",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Módl się",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "Inne modlitwy",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Menu\nHistoria\nUstawienia\nWi-Fi\nKarta SD\nDźwięk\nWibracje\nInformacje",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Ekran\nDźwięk i głos\nStart i zasilanie\nData i czas\nInformacje",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Historia modlitw\nŚrednie\nŁączny czas\nTajemnice\nDziesiątki I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Ekran\nTapeta\nOrientacja\nSygnały\nCzytanie\nOdtwarzanie\nPrzy starcie\nWyłączanie\nOdłącz USB\nTak\nNie\nNigdy\nIntencje\nAuto\nMódl się\nWstecz\nWznów\nWybór\nOd nowa\nWył.\nWł.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Kalibracja dotyku\nStart\nWyzeruj\nAnuluj\nZapisz\nPowtórz\nTest",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Dotknij kolejno środka każdego punktu.\nZapisać kalibrację?\nUsunąć kalibrację?\nPomiar niedokładny.\nNie udało się zapisać.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnostyka",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Motyw dźwiękowy\nPosłuchaj\nWyciszono\nDźwięk zajęty\nOtwórz ponownie",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
         "namespace": "mysteries",
         "key": "mS",
-        "value": "-\nradosne (pon.|so.)\nświałta (czw.)\nbolesne (wt.|pt.)\nchwalebne (śr.|niedz.)\nKoronka\nKoronka Pokoju\nIntencja",
+        "value": "-\nradosne (pon.|so.)\nświatła (czw.)\nbolesne (wt.|pt.)\nchwalebne (śr.|niedz.)\nKoronka\nKoronka Pokoju\nIntencja",
         "storageType": "blob",
         "encoding": "utf-8"
       },

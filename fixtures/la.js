@@ -5,7 +5,7 @@ window.registerNvsEditorFixture({
   "state": {
     "format": "smartrosary-language-v1",
     "language": "la",
-    "version": "1.50",
+    "version": "1.54",
     "partitionSize": 20480,
     "nvsVersion": 2,
     "namespaceOrder": [
@@ -640,6 +640,139 @@ window.registerNvsEditorFixture({
         "namespace": "lang",
         "key": "l090",
         "value": "Error Wi-Fi",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l091",
+        "value": "Cum applicatione coniunctum",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l092",
+        "value": "Gaudiosa\nF. II / Sabb.\nAnnuntiatio\nVisitatio\nNativitas\nPraesentatio\nInventio in templo",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l093",
+        "value": "Luminosa\nF. V\nBaptismus Iesu\nNuptiae Canae\nRegnum Dei\nTransfiguratio\nEucharistia",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l094",
+        "value": "Dolorosa\nF. III / VI\nAgonia in horto\nFlagellatio\nCorona spinea\nVia Crucis\nCrucifixio",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l095",
+        "value": "Gloriosa\nF. IV / Dom.\nResurrectio\nAscensio\nPentecostes\nAssumptio\nCoronatio Mariae",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l096",
+        "value": "Corona Divinae Misericordiae",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l097",
+        "value": "Corona Pacis",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l098",
+        "value": "Sine mysterio",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l099",
+        "value": "Ab initio",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l100",
+        "value": "Ora",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l101",
+        "value": "Aliae preces",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l102",
+        "value": "Index\nHistoria\nOptiones\nWi-Fi\nCharta SD\nSonus\nVibratio\nDe instrumento",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l103",
+        "value": "Ecranum\nSonus et vox\nInitium et vis\nDies et hora\nDe instrumento",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l104",
+        "value": "Preces\nMedia tempora\nTempora tota\nMysteria\nDecades I–V",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l105",
+        "value": "Ecranum\nImago\nConversio\nSoni\nVox\nLectio\nInitium\nExstinctio\nUSB amota\nIta\nNon\nNumquam\nIntentiones\nAuto\nOra\nRedi\nPerge\nElectio\nInitium\nExstingue\nMane",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l106",
+        "value": "Tactum aptare\nIncipe\nRestitue\nRevoca\nServa\nItera\nProba",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l107",
+        "value": "Medium cuiusque puncti ordine tange.\nVisne servare?\nVisne ad prima redire?\nMensura incerta.\nServari non potuit.",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l108",
+        "value": "Diagnostica",
+        "storageType": "blob",
+        "encoding": "utf-8"
+      },
+      {
+        "namespace": "lang",
+        "key": "l109",
+        "value": "Sonus\nAudi\nMutum\nOccupatum\nAperi iterum",
         "storageType": "blob",
         "encoding": "utf-8"
       },

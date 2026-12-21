@@ -124,3 +124,16 @@ stays unchanged because the additional groups exceed its 20 KiB partition.
 |---|---|
 | `l112` | Hold to erase, check card, format FAT32, mount, create folder, verify writes |
 | `l113` | Missing or swapped card, device memory, format, mount, write, delayed operation |
+
+### Diagnostics and SD backup
+
+`device-panels.json` supplies the firmware fallback for all eight languages.
+Optional NVS text groups override the corresponding group when complete.
+The 20 KiB language partition and version 1.54 stay unchanged.
+
+| Key | Lines in display order |
+|---|---|
+| l114 | Free, battery, system, charging, yes, no, charge limit |
+| l115 | Backup, create, restore, empty, hold to replace, saved |
+| l116 | Invalid archive, storage error, scope, file collision or no space |
+| l117 | Estimated equivalent charge cycles on diagnostic-capable S3 devices |

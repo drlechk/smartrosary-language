@@ -111,3 +111,16 @@ The intention list uses the short mystery names from `l092` through `l095`.
 wallpapers, voice packages, sound themes, other files and archived files.
 Keep all eight locales and the same order. Archived files are a subset of the
 total. This companion resource does not change the NVS language partition.
+
+### SD setup (firmware 2.03)
+
+`sd-setup.json` supplies two six-line fallback groups for the SD models.
+Keep the order and limit each group to 191 UTF-8 bytes including newlines.
+The installed partition still supplies the warnings and button labels.
+Optional groups l112 and l113 take precedence when present. Language 1.54
+stays unchanged because the additional groups exceed its 20 KiB partition.
+
+| Key | Lines in display order |
+|---|---|
+| `l112` | Hold to erase, check card, format FAT32, mount, create folder, verify writes |
+| `l113` | Missing or swapped card, device memory, format, mount, write, delayed operation |

@@ -108,9 +108,10 @@ The intention list uses the short mystery names from `l092` through `l095`.
 ### SD information (firmware 2.02)
 
 `sd-files.json` supplies the firmware build with labels in the order total files,
-wallpapers, voice packages, sound themes, other files and archived files.
+wallpapers, voice packages, sound themes, other files, archived files and backups.
 Keep all eight locales and the same order. Archived files are a subset of the
-total. This companion resource does not change the NVS language partition.
+total. Each completed SD backup contributes one file to the total.
+This companion resource does not change the NVS language partition.
 
 ### SD setup (firmware 2.03)
 

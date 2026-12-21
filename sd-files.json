@@ -5,7 +5,8 @@
     "Voices",
     "Sound themes",
     "Other",
-    "Archived"
+    "Archived",
+    "Backups"
   ],
   "de": [
     "Dateien",
@@ -13,7 +14,8 @@
     "Sprachpakete",
     "Klangthemen",
     "Sonstige",
-    "Im Archiv"
+    "Im Archiv",
+    "Sicherungen"
   ],
   "pl": [
     "Pliki",
@@ -21,7 +23,8 @@
     "Głosy",
     "Motywy dźwiękowe",
     "Inne",
-    "W archiwum"
+    "W archiwum",
+    "Kopie zapasowe"
   ],
   "fr": [
     "Fichiers",
@@ -29,7 +32,8 @@
     "Voix",
     "Thèmes sonores",
     "Autres",
-    "Archivés"
+    "Archivés",
+    "Sauvegardes"
   ],
   "es": [
     "Archivos",
@@ -37,7 +41,8 @@
     "Voces",
     "Temas de sonido",
     "Otros",
-    "Archivados"
+    "Archivados",
+    "Copias de seguridad"
   ],
   "pt": [
     "Ficheiros",
@@ -45,7 +50,8 @@
     "Vozes",
     "Temas sonoros",
     "Outros",
-    "Arquivados"
+    "Arquivados",
+    "Cópias de segurança"
   ],
   "it": [
     "File",
@@ -53,7 +59,8 @@
     "Voci",
     "Temi sonori",
     "Altri",
-    "Archiviati"
+    "Archiviati",
+    "Backup"
   ],
   "la": [
     "Tabulae",
@@ -61,6 +68,7 @@
     "Voces",
     "Soni",
     "Aliae",
-    "In archivo"
+    "In archivo",
+    "Copiae"
   ]
 }

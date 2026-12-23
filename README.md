@@ -96,7 +96,7 @@ groups use the matching translation compiled from these fixtures.
 | `l105` | Screen, wallpaper, rotation, tones, voice, playback, startup, shutdown, unplug USB, on, off, never, intentions, auto, pray, back, resume, preset, new, powered off, powered on |
 | `l106` | Calibrate touch, start, reset, cancel, save, retry, check |
 | `l107` | Tap the targets, confirm save, confirm reset, inaccurate taps, save error |
-| `l108` | Diagnostics (settings entry and page title) |
+| `l108` | Diagnostics title, hide expired intentions (subtitle) |
 | `l109` | Sound theme, preview, muted, busy, reopen |
 
 `sound-themes.json` contains the twelve localized theme names in audio manifest order.
@@ -138,6 +138,10 @@ The 20 KiB language partition and version 1.54 stay unchanged.
 | l115 | Backup, create, restore, empty, hold to replace, saved |
 | l116 | Invalid archive, storage error, scope, file collision or no space |
 | l117 | Estimated equivalent charge cycles on diagnostic-capable S3 devices |
+
+## Expired intentions (1.57)
+
+Firmware 2.14 pairs the existing intentions heading in line 13 of `l105` with the second line of `l108` for the settings switch. The first line remains the diagnostics label. Older partitions keep their installed diagnostics title and receive the switch text from the compiled translation. All eight partitions remain 20 KiB.
 
 ## Separate format settings (1.56)
 

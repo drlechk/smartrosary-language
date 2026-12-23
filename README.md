@@ -91,7 +91,7 @@ groups use the matching translation compiled from these fixtures.
 | Key | Lines in display order |
 |---|---|
 | `l102` | Menu, history, settings, Wi-Fi, SD, sound, vibration, device info |
-| `l103` | Display, sound and voice, power, date and time, info |
+| `l103` | Display, sound and voice, power, date and time, info, date and time format |
 | `l104` | History, averages, total times, mysteries, decades |
 | `l105` | Screen, wallpaper, rotation, tones, voice, playback, startup, shutdown, unplug USB, on, off, never, intentions, auto, pray, back, resume, preset, new, powered off, powered on |
 | `l106` | Calibrate touch, start, reset, cancel, save, retry, check |
@@ -138,6 +138,10 @@ The 20 KiB language partition and version 1.54 stay unchanged.
 | l115 | Backup, create, restore, empty, hold to replace, saved |
 | l116 | Invalid archive, storage error, scope, file collision or no space |
 | l117 | Estimated equivalent charge cycles on diagnostic-capable S3 devices |
+
+## Separate format settings (1.56)
+
+Firmware 2.13 uses the sixth line of `l103` for the separate format page in Settings. The first five lines keep their indices. The two captions still come from `l118`. With an older five-line `l103`, firmware 2.13 keeps the installed lines and supplies the last one from the compiled translation. The partition size and stored format values are unchanged.
 
 ## History and clock formats (1.55)
 

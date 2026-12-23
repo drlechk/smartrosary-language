@@ -138,3 +138,17 @@ The 20 KiB language partition and version 1.54 stay unchanged.
 | l115 | Backup, create, restore, empty, hold to replace, saved |
 | l116 | Invalid archive, storage error, scope, file collision or no space |
 | l117 | Estimated equivalent charge cycles on diagnostic-capable S3 devices |
+
+## History and clock formats (1.55)
+
+Firmware 2.10 reads the 21 lines of `lang/l118` from the installed language
+partition. Lines 1–7 name the weekdays starting on Sunday. Lines 8–19 are
+the month abbreviations from January to December. The final two lines label
+the time and date selectors. Keep axis labels at most three characters and
+the complete group below 192 UTF-8 bytes. The firmware generates its fallback
+from the same fixtures for older partitions. Existing key assignments and the
+20 KiB partition layout remain unchanged.
+
+The German upload retry, Spanish update retry, and clock warnings in German,
+Spanish, French and Italian are shorter to fit the partition. All other
+existing values remain unchanged.
